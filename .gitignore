@@ -1,0 +1,34 @@
+# Cocos2d-x 引擎（外部依赖，不提交）
+cocos2d/
+
+# 平台工程目录（可重新生成）
+proj.android/
+proj.ios_mac/
+proj.linux/
+proj.win32/
+
+# 构建输出
+build/
+bin/
+lib/
+Debug/
+Release/
+
+# IDE 文件
+.vs/
+*.suo
+*.user
+*.sdf
+*.opensdf
+.idea/
+cmake-build-*/
+
+# Office 临时文件（不提交）
+~$*
+
+# 其他临时文件
+*.tmp
+*.temp
+*.log
+.DS_Store
+Thumbs.db
